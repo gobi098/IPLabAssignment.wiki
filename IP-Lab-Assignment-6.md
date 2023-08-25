@@ -1,4 +1,4 @@
-# IP Lab 6
+# IP Lab Assignment 6
 
 ## Use the provided pcap file (Arp) to answer the following questions.
 
