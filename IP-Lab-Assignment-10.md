@@ -72,7 +72,7 @@ time.sleep(10)
 
 ![image](https://github.com/gobi098/IPLabAssignment/assets/43345588/742c445b-f25a-4341-be95-72253d4d2d9f)
 
-The above code create a new TUN interface suz0 ip address | grep lin0
+The above code create a new TUN interface lin0 ip address | grep lin0
 
 ![image](https://github.com/gobi098/IPLabAssignment/assets/43345588/18262339-e79f-4dc0-b980-a29446217304)
 
